@@ -1,0 +1,4 @@
+{
+    "accuracy": "0.7410",
+    "classification_report": "              precision    recall  f1-score   support\n\n           0       0.68      0.67      0.67       683\n           1       0.78      0.79      0.79      1035\n\n    accuracy                           0.74      1718\n   macro avg       0.73      0.73      0.73      1718\nweighted avg       0.74      0.74      0.74      1718\n"
+}
